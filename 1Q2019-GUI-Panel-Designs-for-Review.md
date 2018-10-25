@@ -12,6 +12,7 @@ System Admins need to manage the connection to the SNMP server/s -- add, edit, r
       * Field validation error if either field is left empty while the other is filled in
       * If both fields are left empty and user saves settings, fields will not persist on the page.
       * Attempts to leave page without saving edits will cause a confirmation message to appear stating changes will not be saved if the action continues
+      * Toast notification appears when save is completed / successful
 
 Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan Gupta (IBM Engineering)
 
