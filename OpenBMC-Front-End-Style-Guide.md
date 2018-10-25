@@ -2,6 +2,7 @@ Contributors: Susan Jasinski (susantjasinski@gmail.com)
 
 ## Purpose
 This front-end style guide is a collection of modular components in the OpenBMC user interface. It includes rules and descriptions for color, typography, margins/spacing, interactions, components descriptions and use cases, etc. 
+
 It benefits designers and developers across all companies contributing to the OpenBMC achieve visual and behavior consistency and makes prototyping ideas and implementing new designs more efficient.
 
 
