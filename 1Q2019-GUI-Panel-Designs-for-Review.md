@@ -5,6 +5,8 @@ System Admins need to manage the connection to the SNMP server/s -- add, edit, r
 * **Add manager button**: adds another set of fields for SNMP server (both manager server and port)
 * **Remove button**: removes the set of fields both manager server and port (last set of fields cannot be removed)
 * **Test button**: validates the Manager Host Name or IP Address connection only (not port field)
+    * Field validation error if the field is left empty
+    * Field validation error if the format is incorrect
 * **Cancel button**: causes changes to not be saved
 * **Save Settings button**: causes fields to be validated and changes are saved regardless of validation status 
     * Manager server field validation error if there's a connection problem or invalid format
