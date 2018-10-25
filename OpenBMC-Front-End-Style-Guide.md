@@ -11,7 +11,7 @@ It benefits designers and developers across all companies contributing to the Op
 
 
 ### Alternatives Considered
-An alternative to the InVision document is to create a wiki in a new openbmc repository
+An alternative to the InVision document is to create a wiki in a new openbmc repository.
 
 
 ### Testing
