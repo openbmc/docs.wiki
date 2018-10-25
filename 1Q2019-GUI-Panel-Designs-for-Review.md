@@ -8,11 +8,11 @@ System Admins need to manage the connection to the SNMP server/s -- add, edit, r
 * **Cancel button**: causes changes to not be saved
 * **Save Settings button**: causes fields to be validated and changes are saved regardless of validation status 
     * Manager server field validation error if there's a connection problem or invalid format
-* Port field validation error if the port's value isn't between 0 to 65,535.
-* Field validation error if either field is left empty while the other is filled in
-      * If both fields are left empty and user saves settings, fields will not persist on the page.
-      * Attempts to leave page without saving edits will cause a confirmation message to appear stating changes will not be saved if the action continues
-      * Toast notification appears when save is completed / successful
+    * Port field validation error if the port's value isn't between 0 to 65,535.
+    * Field validation error if either field is left empty while the other is filled in
+    * If both fields are left empty and user saves settings, fields will not persist on the page.
+    * Attempts to leave page without saving edits will cause a confirmation message to appear stating changes will not be saved if the action continues
+    * Toast notification appears when save is completed / successful
 
 Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan Gupta (IBM Engineering)
 
