@@ -7,7 +7,7 @@ It benefits the team in two ways: (1) prototyping ideas and implementing new des
 
 
 ### Proposed Design
-[OpenBMC Front-End Style Guide](https://ibm.invisionapp.com/share/EBNYECMH3Y2)
+[OpenBMC Front-End Style Guide in InVision](https://ibm.invisionapp.com/share/EBNYECMH3Y2)
 
 
 ### Alternatives Considered
