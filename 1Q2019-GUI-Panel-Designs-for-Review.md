@@ -2,11 +2,11 @@
 https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318873185_SNMP_Default
 
 System Admins need to manage the connection to the SNMP server/s -- add, edit, remove, test connection
-* Add manager button: adds another set of fields for SNMP server (both manager server and port)
-* Remove button: removes the set of fields both manager server and port (last set of fields cannot be removed)
-* Test button: validates the Manager Host Name or IP Address connection only (not port field)
-* Cancel button: causes changes to not be saved
-* Save Settings button: causes fields to be validated and changes are saved regardless of validation status 
+* **Add manager button**: adds another set of fields for SNMP server (both manager server and port)
+* **Remove button**: removes the set of fields both manager server and port (last set of fields cannot be removed)
+* **Test button**: validates the Manager Host Name or IP Address connection only (not port field)
+* **Cancel button**: causes changes to not be saved
+* **Save Settings button**: causes fields to be validated and changes are saved regardless of validation status 
       * Manager server field validation error if there's a connection problem or invalid format
       * Port field validation error if the port's value isn't between 0 to 65,535.
       * Field validation error if either field is left empty while the other is filled in
