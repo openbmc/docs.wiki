@@ -31,20 +31,19 @@ System Admins need to add and remove Role Groups of users (as defined by the LDA
 
 
 System Admins need to manage the communication configuration for authenticated between the BMC and LDAP servers.
-**Disable LDAP authentication checkbox**: when enabled, stops communication for authenticated between the BMC and LDAP servers; only locally configured users could log in to the BMC
-**Show / Hide toggle**: causes the field's value to display as text (Show) or asterisks (Hide)
-**Manage Certificates**: causes the **SSL Certification** panel to display
-**Cancel button**: causes changes to not be saved
-**Save Settings button**: causes fields to be validated and changes to be saved 
-    * Server URI field validation error if there's an invalid format
-    * Port field validation error if the port's value isn't between 0 to 65,535.
-    * Field validation error if either field is left empty while the other is filled in
-    * If both fields are left empty and user saves settings, fields will not persist on the page.
+*** Disable LDAP authentication checkbox**: when enabled, stops communication for authenticated between the BMC and LDAP servers; only locally configured users could log in to the BMC
+* **Show / Hide toggle**: causes the field's value to display as text (Show) or asterisks (Hide)
+* **Cancel button**: causes changes to not be saved
+* **Save Settings button**: causes fields to be validated and changes to be saved 
+    * Server URI, Bind DN and Base DN field validation error for invalid formats
+    * Bind DN Password field validation error for incorrect/invalid password
     * Attempts to leave page without saving edits will cause a confirmation message to appear stating changes will not be saved if the action continues
     * Toast notification appears when save is completed / successful
 
 
-**3 file upload options**: CA certificate file, client certificate file, SSL certificate file
+System Admins need to understand which certificates are being used for authentication, and should be able to quickly go to the appropriate panel to change them.
+* **3 file upload options**: CA certificate file, client certificate file, SSL certificate file
+* **Manage Certificates button**: causes the **SSL Certification** panel to display
 
 Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Tom Joseph (IBM Engineering)
 
