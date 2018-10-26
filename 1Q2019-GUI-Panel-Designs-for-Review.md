@@ -52,9 +52,17 @@ _Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Tom Jo
 [SSL Certificate -- InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups)
 
 System Admins need to manage the SSL certificate  that are being used for communication authentication between the LDAP server and BMC server; and keep track of their expiration dates.
-* **Remove button**: removes the certificate file from the configuration; the **Current File** value changes to None, and the **Valid from** and **Valid Unit** values change to an em-dash
-* **Choose file button**: causes a browser-default file dialog to appear, and when the dialog closes the file name appears next to the button
-* **Upload file button**: causes the file to be upload to the BMC server, and for a progress indicator to appear below the Choose File button with an indeterminate progress icon to animate until the file upload is complete
+* **Remove button**: removes the certificate file from the configuration
+    * **Current file** value changes to None
+    * **Valid from** and **Valid until** values change to an em-dash
+* **Choose file button**: causes a browser-default file dialog to appear; when the dialog closes the number of files selected appears next to the button, and a file progress indicator displays for each file below it  
+    * indeterminate progress icon animates until the file _____ is complete
+    * a remove "x" icon appears when the file _____s successfully
+    * **X icon** causes the file to be removed from the list of files ready to be uploaded
+* **Upload file button**: causes the file/s to be upload to the BMC server, and for an upload progress indicator to replace each file progress indicator 
+    * indeterminate progress icon animates until the file upload is complete
+    * the upload progress indicator disappears and the file name value is displayed next to **Current File label** when the file is uploaded successfully
+    * the upload progress indicator is replaced by the file upload indicator with a validation error (error icon, red outline and error icon) when the file upload fails for any reason
 * There are 3 types of certificates: 
     * CA certificate (required)
     * Client certificate (optional)
