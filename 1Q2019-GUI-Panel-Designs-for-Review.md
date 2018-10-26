@@ -1,4 +1,4 @@
-## SNMP Server Management
+### SNMP Server Management
 [SNMP Settings -- InVision Mockups ](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318873185_SNMP_Default)
 
 System Admins need to manage the connection to the SNMP server/s -- add, edit, remove, test connection.
@@ -16,10 +16,11 @@ System Admins need to manage the connection to the SNMP server/s -- add, edit, r
     * Attempts to leave page without saving edits will cause a confirmation message to appear stating changes will not be saved if the action continues
     * Toast notification appears when save is completed / successful
 
-Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan Gupta (IBM Engineering)
+_Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan Gupta (IBM Engineering)_
 
 
-## LDAP - server management
+
+### LDAP - server management
 [LDAP Settings - InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878221_LDAP_FTU)
 
 System Admins need to add and remove Role Groups of users (as defined by the LDAP server) who can access the BMC through the LDAP server, and modify their privileges.
@@ -29,7 +30,6 @@ System Admins need to add and remove Role Groups of users (as defined by the LDA
 * **Delete role group button**: remove an LDAP server's role group (created using the LDAP server) from the list of people that can access the BMC 
     * Becomes enabled when a group's checkbox is selected in the table
 
-
 System Admins need to manage the communication configuration for authenticated between the BMC and LDAP servers.
 *** Disable LDAP authentication checkbox**: when enabled, stops communication for authenticated between the BMC and LDAP servers; only locally configured users could log in to the BMC
 * **Show / Hide toggle**: causes the field's value to display as text (Show) or asterisks (Hide)
@@ -38,30 +38,23 @@ System Admins need to manage the communication configuration for authenticated b
     * Server URI, Bind DN and Base DN field validation error for invalid formats
     * Bind DN Password field validation error for incorrect/invalid password
     * Attempts to leave page without saving edits will cause a confirmation message to appear stating changes will not be saved if the action continues
-    * Toast notification appears when save is completed / successful
-
+    * Toast notification appears when save is completed without validation errors
 
 System Admins need to understand which certificates are being used for authentication, and should be able to quickly go to the appropriate panel to change them.
-* **3 file upload options**: CA certificate file, client certificate file, SSL certificate file
+* **3 file download options**: CA certificate file, client certificate file, SSL certificate file
 * **Manage Certificates button**: causes the **SSL Certification** panel to display
 
-Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Tom Joseph (IBM Engineering)
+_Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Tom Joseph (IBM Engineering)_
 
 
-## LDAP - SSL certificate uploads
+
+### LDAP - SSL certificate generation and downloads
 [SSL Certificate -- InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups)
 
-Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Jayanth Othayoth (IBM Engineering)
-
-System Admins need to be able to manage the connection to the LDPA server/s -- add, edit, remove
+System Admins need to be able to manage the certificates used to connect to the LDPA server/s 
 * In AMI, it looks like they show the valid dates for SSL certificate file "valid from A, valid until Z". I’m assuming this data would be valuable to show to the user as they upload their file. Would this information also be available for the CA and client certificate files (since the CA, client and SSL are the files we are giving our users the ability to upload in the LDAP settings page?)
 
-
-## LDAP - Generate Certificates
-
-System Admins need to be able to manage the connection to the LDPA server/s -- add, edit, remove
-
-Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Jayanth Othayoth (IBM Engineering)
+_Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Jayanth Othayoth (IBM Engineering)_
 
 
 
