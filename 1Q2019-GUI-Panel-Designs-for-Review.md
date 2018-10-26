@@ -48,7 +48,7 @@ _Contributors: Alissa Lee (IBM UX Design), Becca Shaw (IBM Front-End Dev), Tom J
 
 
 
-# LDAP - SSL certificate generation and downloads
+# LDAP - SSL certificate generation and uploads
 [SSL Certificate -- InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups)
 
 System Admins need to manage the SSL certificate  that are being used for communication authentication between the LDAP server and BMC server; and keep track of their expiration dates.
