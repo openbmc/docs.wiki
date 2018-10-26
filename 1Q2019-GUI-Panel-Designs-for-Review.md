@@ -16,7 +16,7 @@ System Admins need to manage the connection to the SNMP server/s -- add, edit, r
     * Attempts to leave page without saving edits will cause a confirmation message to appear stating changes will not be saved if the action continues
     * Toast notification appears when save is completed without validation errors
 
-_Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan Gupta (IBM Engineering)_
+_Contributors: Alissa Lee (IBM UX Design), Gunnar Mills (IBM Front-End Dev), Ratan Gupta (IBM Engineering)_
 
 
 
@@ -44,7 +44,7 @@ System Admins need to understand which certificates are being used for authentic
 * **3 file download options**: CA certificate file, client certificate file, SSL certificate file
 * **Manage Certificates button**: causes the **SSL Certification** panel to display
 
-_Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Tom Joseph (IBM Engineering)_
+_Contributors: Alissa Lee (IBM UX Design), Becca Shaw (IBM Front-End Dev), Tom Joseph (IBM Engineering)_
 
 
 
@@ -68,7 +68,7 @@ System Admins need to manage the SSL certificate  that are being used for commun
     * Client certificate (optional)
     * SSL certificate (optional)
 
-_Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Jayanth Othayoth (IBM Engineering)_
+_Contributors: Alissa Lee (IBM UX Design), Becca Shaw (IBM Front-End Dev), Jayanth Othayoth (IBM Engineering)_
 
 
 
