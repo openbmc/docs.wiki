@@ -1,4 +1,4 @@
-## SNMP Settings
+## SNMP Server Management
 [SNMP Settings -- InVision Mockups ](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318873185_SNMP_Default)
 
 System Admins need to manage the connection to the SNMP server/s -- add, edit, remove, test connection
@@ -20,7 +20,6 @@ Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan
 
 
 ## LDAP - server management
-[SSL Certificate -- InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups)
 [LDAP Settings - InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878221_LDAP_FTU)
 
 System Admins need to manage the connection to the SNMP server/s -- add, edit, remove, test connection
@@ -38,6 +37,8 @@ System Admins need to be able to manage the connection to the LDPA server/s -- a
 
 
 ## LDAP - SSL certificate uploads
+[SSL Certificate -- InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups)
+
 Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Jayanth Othayoth (IBM Engineering)
 
 System Admins need to be able to manage the connection to the LDPA server/s -- add, edit, remove
