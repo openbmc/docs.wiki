@@ -22,12 +22,15 @@ Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan
 ## LDAP - server management
 [LDAP Settings - InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878221_LDAP_FTU)
 
-* System Admins need to manage the connection to the LDAP server/s -- add, edit, remove, test connection.
+System Admins need to manage the connection to the LDAP server/s -- add, edit, remove, test connection.
 * **Add role group button**: add an LDAP server's role group (created using the LDAP server) to the list of people that can access the BMC, and assign a set of pre-defined privileges to that group
 * **Modify role group button**: modify the pre-defined privileges assigned to that group
     * Becomes enabled when checkboxes are selected in the table
-* **Delete role group button**: remove an LDAP server's role group (created using the LDAP server) from the list of people that can access the BMC
+* **Delete role group button**: remove an LDAP server's role group (created using the LDAP server) from the list of people that can access the BMC 
     * Becomes enabled when checkboxes are selected in the table
+
+
+
 
 * **Remove button**: removes the set of fields both manager server and port (last set of fields cannot be removed)
 * **Test button**: validates the Manager Host Name or IP Address connection only (not port field)
