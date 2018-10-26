@@ -52,9 +52,9 @@ _Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Tom Jo
 [SSL Certificate -- InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups)
 
 System Admins need to manage the SSL certificate  that are being used for communication authentication between the LDAP server and BMC server; and keep track of their expiration dates.
-* **Remove button**: removes the certificate file from the configuration; the **Current File** value changes to None, and the **Valid from**: and **Valid Unit** values change to an em-dash
+* **Remove button**: removes the certificate file from the configuration; the **Current File** value changes to None, and the **Valid from** and **Valid Unit** values change to an em-dash
 * **Choose file button**: causes a browser-default file dialog to appear, and when the dialog closes the file name appears next to the button
-* **Upload file button**: causes the file to be uploaded to the BMC server
+* **Upload file button**: causes the file to be upload to the BMC server, and for a progress indicator to appear below the Choose File button with an indeterminate progress icon to animate until the file upload is complete
 * There are 3 types of certificates: 
     * CA certificate (required)
     * Client certificate (optional)
