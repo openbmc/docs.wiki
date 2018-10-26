@@ -20,6 +20,18 @@ Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan
 
 
 ## LDAP - server management
+[https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups)
+[https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878221_LDAP_FTU](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878221_LDAP_FTU)
+
+System Admins need to manage the connection to the SNMP server/s -- add, edit, remove, test connection
+
+
+Fields to enter by user: #177 (comment)
+File upload (3 options): CA certificate file, client certificate file, SSL certificate file
+Outstanding Questions:
+1- Is SSL certificate file only relevant to the LDAP setting configuration or is that a requirement somewhere else in the GUI?
+2- In AMI, it looks like they show the valid dates for SSL certificate file "valid from A, valid until Z". I’m assuming this data would be valuable to show to the user as they upload their file. Would this information also be available for the CA and client certificate files (since the CA, client and SSL are the files we are giving our users the ability to upload in the LDAP settings page?)
+
 Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Tom Joseph (IBM Engineering)
 
 System Admins need to be able to manage the connection to the LDPA server/s -- add, edit, remove
