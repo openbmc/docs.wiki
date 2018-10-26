@@ -37,7 +37,6 @@ System Admins need to manage the communication configuration for authenticated b
 **Cancel button**: causes changes to not be saved
 **Save Settings button**: causes fields to be validated and changes to be saved 
     * Server URI field validation error if there's an invalid format
-
     * Port field validation error if the port's value isn't between 0 to 65,535.
     * Field validation error if either field is left empty while the other is filled in
     * If both fields are left empty and user saves settings, fields will not persist on the page.
