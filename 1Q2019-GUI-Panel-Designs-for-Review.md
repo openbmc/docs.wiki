@@ -8,7 +8,7 @@ System Admins need to manage the connection to the SNMP server/s -- add, edit, r
     * Field validation error if the field is left empty
     * Field validation error if the format is incorrect
 * **Cancel button**: causes changes to not be saved
-* **Save Settings button**: causes fields to be validated and changes are saved regardless of validation status 
+* **Save Settings button**: causes fields to be validated and changes to be saved regardless of validation status 
     * Manager server field validation error if there's a connection problem or invalid format
     * Port field validation error if the port's value isn't between 0 to 65,535.
     * Field validation error if either field is left empty while the other is filled in
@@ -25,25 +25,29 @@ Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan
 System Admins need to add and remove Role Groups of users (as defined by the LDAP server) who can access the BMC through the LDAP server, and modify their privileges.
 * **Add role group button**: add an LDAP server's role group (created using the LDAP server) to the list of people that can access the BMC, and assign a set of pre-defined privileges to that group
 * **Modify role group button**: modify the pre-defined privileges assigned to that group
-    * Becomes enabled when checkboxes are selected in the table
+    * Becomes enabled when a group's checkbox is selected in the table
 * **Delete role group button**: remove an LDAP server's role group (created using the LDAP server) from the list of people that can access the BMC 
-    * Becomes enabled when checkboxes are selected in the table
+    * Becomes enabled when a group's checkbox is selected in the table
 
 
 System Admins need to manage the communication configuration for authenticated between the BMC and LDAP servers.
-* **Disable LDAP authentication checkbox**: when enabled, stops communication for authenticated between the BMC and LDAP servers; only locally configured users could log in to the BMC
+**Disable LDAP authentication checkbox**: when enabled, stops communication for authenticated between the BMC and LDAP servers; only locally configured users could log in to the BMC
+**Show / Hide toggle**: causes the field's value to display as text (Show) or asterisks (Hide)
+**Manage Certificates**: causes the **SSL Certification** panel to display
+**Cancel button**: causes changes to not be saved
+**Save Settings button**: causes fields to be validated and changes to be saved 
+    * Server URI field validation error if there's an invalid format
 
-* **Cancel button**: causes changes to not be saved
-* **Save Settings button**: causes fields to be validated and changes are saved regardless of validation status 
+    * Port field validation error if the port's value isn't between 0 to 65,535.
+    * Field validation error if either field is left empty while the other is filled in
+    * If both fields are left empty and user saves settings, fields will not persist on the page.
+    * Attempts to leave page without saving edits will cause a confirmation message to appear stating changes will not be saved if the action continues
+    * Toast notification appears when save is completed / successful
 
-* **3 file upload options**: CA certificate file, client certificate file, SSL certificate file
 
-1- Is SSL certificate file only relevant to the LDAP setting configuration or is that a requirement somewhere else in the GUI?
-2- In AMI, it looks like they show the valid dates for SSL certificate file "valid from A, valid until Z". I’m assuming this data would be valuable to show to the user as they upload their file. Would this information also be available for the CA and client certificate files (since the CA, client and SSL are the files we are giving our users the ability to upload in the LDAP settings page?)
+**3 file upload options**: CA certificate file, client certificate file, SSL certificate file
 
 Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Tom Joseph (IBM Engineering)
-
-System Admins need to be able to manage the connection to the LDPA server/s -- add, edit, remove
 
 
 ## LDAP - SSL certificate uploads
@@ -52,6 +56,7 @@ System Admins need to be able to manage the connection to the LDPA server/s -- a
 Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Jayanth Othayoth (IBM Engineering)
 
 System Admins need to be able to manage the connection to the LDPA server/s -- add, edit, remove
+* In AMI, it looks like they show the valid dates for SSL certificate file "valid from A, valid until Z". I’m assuming this data would be valuable to show to the user as they upload their file. Would this information also be available for the CA and client certificate files (since the CA, client and SSL are the files we are giving our users the ability to upload in the LDAP settings page?)
 
 
 ## LDAP - Generate Certificates
