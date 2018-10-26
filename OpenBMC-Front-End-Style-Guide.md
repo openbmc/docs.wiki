@@ -7,10 +7,8 @@ It benefits designers and developers across all companies contributing to the Op
 
 
 ### Proposed Design
-[OpenBMC Front-End Style Guide in InVision](https://ibm.invisionapp.com/share/EBNYECMH3Y2)
+[OpenBMC Front-End Style Guide -- InVision](https://ibm.invisionapp.com/share/EBNYECMH3Y2)
 
-
-### Alternatives Considered
 An alternative to the InVision document is to create a wiki in a new openbmc repository.
 
 
