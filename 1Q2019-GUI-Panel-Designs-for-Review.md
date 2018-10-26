@@ -1,4 +1,4 @@
-### SNMP Server Management
+# SNMP Server Management
 [SNMP Settings -- InVision Mockups ](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318873185_SNMP_Default)
 
 System Admins need to manage the connection to the SNMP server/s -- add, edit, remove, test connection.
@@ -8,19 +8,19 @@ System Admins need to manage the connection to the SNMP server/s -- add, edit, r
     * Field validation error if the field is left empty
     * Field validation error if the format is incorrect
 * **Cancel button**: causes changes to not be saved
-* **Save Settings button**: causes fields to be validated and changes to be saved regardless of validation status 
+* **Save Settings button**: causes fields to be validated, and changes to be saved if there are no validation errors 
     * Manager server field validation error if there's a connection problem or invalid format
     * Port field validation error if the port's value isn't between 0 to 65,535.
     * Field validation error if either field is left empty while the other is filled in
     * If both fields are left empty and user saves settings, fields will not persist on the page.
     * Attempts to leave page without saving edits will cause a confirmation message to appear stating changes will not be saved if the action continues
-    * Toast notification appears when save is completed / successful
+    * Toast notification appears when save is completed without validation errors
 
 _Contributors: Alissa Lee (IBM UX Design) Gunnar Mills (IBM Front-End Dev), Ratan Gupta (IBM Engineering)_
 
 
 
-### LDAP - server management
+# LDAP - server management
 [LDAP Settings - InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878221_LDAP_FTU)
 
 System Admins need to add and remove Role Groups of users (as defined by the LDAP server) who can access the BMC through the LDAP server, and modify their privileges.
@@ -48,11 +48,19 @@ _Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Tom Jo
 
 
 
-### LDAP - SSL certificate generation and downloads
+# LDAP - SSL certificate generation and downloads
 [SSL Certificate -- InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups)
 
-System Admins need to be able to manage the certificates used to connect to the LDPA server/s 
-* In AMI, it looks like they show the valid dates for SSL certificate file "valid from A, valid until Z". I’m assuming this data would be valuable to show to the user as they upload their file. Would this information also be available for the CA and client certificate files (since the CA, client and SSL are the files we are giving our users the ability to upload in the LDAP settings page?)
+System Admins need to manage the SSL certificate  that are being used for communication authentication between the LDAP server and BMC server; and keep track of their expiration dates.
+* There are 3 types of certificates: 
+    * CA certificate (required)
+    * Client certificate (optional)
+    * SSL certificate (optional)
+
+* **Remove button**: removes the certificate file from the configuration; the **Current File** value changes to None, and the **Valid from**: and **Valid Unit** values change to an em-dash
+* **Choose file button**: causes a browser-default file dialog to appear, and when the dialog closes the file name appears next to the button
+* **Upload file button**: causes the file to be uploaded to the 
+
 
 _Contributors: Alissa Lee (IBM UX Design) Becca Shaw (IBM Front-End Dev), Jayanth Othayoth (IBM Engineering)_
 
