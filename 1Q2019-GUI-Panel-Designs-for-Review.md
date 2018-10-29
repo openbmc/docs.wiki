@@ -20,7 +20,7 @@ _Contributors: Alissa Lee (IBM UX Design), Gunnar Mills (IBM Front-End Dev), Rat
 
 
 
-# LDAP - server management
+# LDAP - Server Management
 [LDAP Settings - InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878221_LDAP_FTU)
 
 System Admins need to add and remove Role Groups of users (as defined by the LDAP server) who can access the BMC through the LDAP server, and modify their privileges.
@@ -48,7 +48,7 @@ _Contributors: Alissa Lee (IBM UX Design), Becca Shaw (IBM Front-End Dev), Tom J
 
 
 
-# LDAP - SSL certificate generation and uploads
+# LDAP - SSL Certificate Generation and Uploads
 [SSL Certificate -- InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318878222_LDAP_Manage_Groups)
 
 System Admins need to manage the SSL certificate  that are being used for communication authentication between the LDAP server and BMC server; and keep track of their expiration dates.
@@ -72,7 +72,7 @@ _Contributors: Alissa Lee (IBM UX Design), Becca Shaw (IBM Front-End Dev), Jayan
 
 
 
-# LDAP: Local Account User Management
+# LDAP - Local Account User Management
 _Contributors: Intel team (ist names here)_
 
 
@@ -89,6 +89,6 @@ _Contributors: Jandra Aranguren (IBM UX Design), Gunnar Mills (IBM Front-End Dev
 
 
 
-# Remote Logging: Manage Server
+# Remote Logging - Manage Server
 
 _Contributors: TBD (IBM UX Design), TBD (IBM Front-End Dev), TBD (IBM Engineering)_
