@@ -72,11 +72,23 @@ _Contributors: Alissa Lee (IBM UX Design), Becca Shaw (IBM Front-End Dev), Jayan
 
 
 
-## LDAP: Local Account User Management
-(Intel team here)
+# LDAP: Local Account User Management
+_Contributors: Intel team (ist names here)_
 
-## Virtual Media and Firmware
 
-## IP KVM
 
-## Remote Logging: Manage Server
+# Virtual Media and Firmware
+
+_Contributors: Jandra Aranguren (IBM UX Design), Gunnar Mills (IBM Front-End Dev)_
+
+
+
+# IP KVM
+
+_Contributors: Jandra Aranguren (IBM UX Design), Gunnar Mills (IBM Front-End Dev)_
+
+
+
+# Remote Logging: Manage Server
+
+_Contributors: TBD (IBM UX Design), TBD (IBM Front-End Dev), TBD (IBM Engineering)_
