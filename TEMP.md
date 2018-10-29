@@ -1,7 +1,9 @@
 # SNMP Server Management
-[SNMP Settings -- InVision Mockups ](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318873185_SNMP_Default)
+[SNMP Settings -- InVision Mockups](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318873185_SNMP_Default)
 
 System Admins need to manage the connection to the SNMP server/s -- add, edit, remove, test connection.
+[SNMP Settings -- Git Issue](https://ibm.invisionapp.com/share/7FNYCEZHU6B#/318873185_SNMP_Default)
+
 
 _Contributors: Alissa Lee (IBM UX Design), Gunnar Mills (IBM Front-End Dev), Ratan Gupta (IBM Engineering)_
 
